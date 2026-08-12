@@ -1,0 +1,4 @@
+/* Page chrome only. All component styling lives inline in App.jsx, exactly
+   as in the original standalone cgpa.html. */
+html, body { margin: 0; background: #0E1117; }
+#root { min-height: 100vh; }
